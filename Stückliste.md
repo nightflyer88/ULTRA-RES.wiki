@@ -1,0 +1,1 @@
+Im Baukasten sind folgende Teile enthalten
