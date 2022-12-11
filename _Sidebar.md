@@ -4,14 +4,14 @@
 * [Stückliste](https://github.com/nightflyer88/ULTRA-RES/wiki/Stückliste)
 * Nicht enthalten
   * [Werkzeuge & Klebstoffe](https://github.com/nightflyer88/ULTRA-RES/wiki/Werkzeuge-&-Klebstoffe)
-  * [RC Komponenten](https://github.com/nightflyer88/ULTRA-RES/wiki/ESP8266:-Aufbau)
-  * [Bügelfolie](https://github.com/nightflyer88/ULTRA-RES/wiki/ESP8266:-Aufbau)
-* [Leitwerke](https://github.com/nightflyer88/ULTRA-RES/wiki/ESP8266:-Betrieb)
-* [Rumpf](https://github.com/nightflyer88/ULTRA-RES/wiki/ESP8266:-Betrieb)
-* [Fläche](https://github.com/nightflyer88/ULTRA-RES/wiki/ESP8266:-Betrieb)
-* [Bespannen](https://github.com/nightflyer88/ULTRA-RES/wiki/ESP8266:-Betrieb)
+  * [RC Komponenten](https://github.com/nightflyer88/ULTRA-RES/wiki/RC-Komponenten)
+  * [Bügelfolie](https://github.com/nightflyer88/ULTRA-RES/wiki/Bügelfolie)
+* [Leitwerke](https://github.com/nightflyer88/ULTRA-RES/wiki/Leitwerke)
+* [Rumpf](https://github.com/nightflyer88/ULTRA-RES/wiki/Rumpf)
+* [Fläche](https://github.com/nightflyer88/ULTRA-RES/wiki/Fläche)
+* [Bespannung](https://github.com/nightflyer88/ULTRA-RES/wiki/Bespannung)
 
 ### Einstellungen
-* [Schwerpunkt & EWD](https://github.com/nightflyer88/ULTRA-RES/wiki/AVR:-Aufbau)
-* [Ruderausschläge](https://github.com/nightflyer88/ULTRA-RES/wiki/AVR:-Firmware-laden)
-* [Ballast](https://github.com/nightflyer88/ULTRA-RES/wiki/AVR:-Einstellung-&-Kalibrierung)
+* [Schwerpunkt & EWD](https://github.com/nightflyer88/ULTRA-RES/wiki/Schwerpunkt-&-EWD)
+* [Ruderausschläge](https://github.com/nightflyer88/ULTRA-RES/wiki/Ruderausschläge)
+* [Ballast](https://github.com/nightflyer88/ULTRA-RES/wiki/Ballast)
