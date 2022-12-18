@@ -1,12 +1,76 @@
 **Bau des Rumpfes**
 
-Empfohlener Leim: Weissleim
+Empfohlener Leim: 
+Holz auf Holz mit Weissleim, Ungeduldige dürfen natürlich auch Sekundenkleber verwenden
+Neodym Magnete und CFK auf Holz mit Sekundenkleber
 
 Zu beginn wird der längs Spannt S0 auf dem Bauplan ausgerichtet, und die Spannten S2B, S2, S3, S4, S5, S9, S10, S11 verklebt. Während dem trocknen des Leims, alle Bauteile mit Stecknadeln oder Gewichten fixieren. 
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf1.png)
 
+Bei den Spanten darauf achten, dass die kleine äussere Fläche unten ist, damit später die Bodenverstärkung S12 passt.
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf2.png)
 
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf3.png)
 
+Hochstarthakenführung S0C einkleben.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf4.png)
 
+Rumpfwurzelrippe S0A und Verstärkung S0B einkleben.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf5.png)
+
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf6.png)
+
+Bei allen schrägen Spanten die Nuten für die 3x3 Kieferleisten einpassen.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf7.png)
+
+Spant S1 und Kieferleisten einkleben, vorne beim Spant S11 auf Länge schneiden.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf8.png)
+
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf9.png)
+
+Rumpf umdrehen und die Spannten S2B, S2, S3, S4, S5, S6, S7, S8, S11 verkleben.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf10.png)
+
+Rumpfwurzelrippe S0A und Verstärkung S0B einkleben.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf11.png)
+
+Hochstarthakenführung S0C und Spant S1 einkleben.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf12.png)
+
+Bei allen schrägen Spanten die Nuten für die 3x3 Kieferleisten einpassen.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf13.png)
+
+Kieferleisten einkleben, vorne beim Spant S11 auf Länge schneiden.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf14.png)
+
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf15.png)
+
+Bei den schrägen Spanten unten die kleinen Kanten abschleifen und danach die Bodenverstärkung S12 einkleben.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf16.png)
+
+Nase zusammenkleben, darauf achten dass die Kieferleisten am Spant S11 plangeschliffen sind, damit die Nasenteile sauber passen. 
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf17.png)
+
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf18.png)
+
+Hochstarthaken vormontieren.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf19.png)
+
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf20.png)
+
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf21.png)
+
+Hochstarthaken im Rumpf einbauen.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf22.png)
+
+Nach dem der Hochstarthaken eingebaut ist, die beiden Wurfplatten S2C verkleben.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf23.png)
+
+Akku-Deckel mit den Teilen D1 - D3 zusammenbauen.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf24.png)
+
+Auf der Innenseite die Kanten 45°x2mm anschleifen, damit der Deckel in den Rumpf passt. Je ein Neodym Magnet in den Rumpf und Deckel mit Sekundenkleber kleben, darauf achten das die Polarität stimmt.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf25.png)
+
+Den Deckel in den Rumpf setzten und verschleifen. Auch die Nase und alle Übergänge verschleifen.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf26.png)
