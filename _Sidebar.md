@@ -16,3 +16,4 @@
 ### Einstellungen
 * [Schwerpunkt & EWD](https://github.com/nightflyer88/ULTRA-RES/wiki/Schwerpunkt-&-EWD)
 * [Ruderausschläge](https://github.com/nightflyer88/ULTRA-RES/wiki/Ruderausschläge)
+* [Erstflug](https://github.com/nightflyer88/ULTRA-RES/wiki/Erstflug)
