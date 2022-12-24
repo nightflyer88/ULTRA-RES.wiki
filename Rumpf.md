@@ -1,5 +1,3 @@
-## **Bau des Rumpfes**
-
 Empfohlener Leim: 
 * Holz auf Holz mit Weissleim, Ungeduldige dürfen natürlich auch Sekundenkleber verwenden
 * Neodym Magnete und CFK auf Holz mit Sekundenkleber
