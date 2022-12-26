@@ -92,3 +92,9 @@ Flächenverbinder mit Sekundenkleber zusammenkleben, das CFK Teil gut anschleife
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf32.jpeg)
 
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf33.jpeg)
+
+Flächenverbinder an Flügelholm einpassen, bis dieser mit leichtem Spiel reinpasst. Der Flächenverbinder sollte das Mass 6.7x6.7mm haben, darauf achten, dass auch die Ecken einwenig an gefast sind. 
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf34.jpeg)
+
+Den Flächenverbinder in den Rumpf kleben; dazu mithilfe einer Fläche den Verbinder ausrichten, und mit wenig Leim heften. Nun die Fläche entfernen, den Verbinder überprüfen so dass dieser gleichmässig verteilt ist, danach fertig verkleben.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf35.jpeg)
