@@ -72,3 +72,17 @@ Auf der Innenseite die Kanten 45°x2mm anschleifen, damit der Deckel in den Rump
 
 Den Deckel in den Rumpf setzten und verschleifen. Auch die Nase und alle Übergänge verschleifen.
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf26.png)
+
+Die Endleiste am Pylon profilieren
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf27.jpeg)
+
+Anlenkhebel zu Spoiler einbauen; dazu ein CFK Stab 2mm auf ca. 10mm Länge zuschneiden
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf28.jpeg)
+
+CFK Achse mit mittelflüssigem Sekundenkleber einkleben, danach bündig schleifen. Darauf achten das der Sekundenkleber nicht in den Hebel läuft und den Hebel festklebt.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf29.jpeg)
+
+Flächenverbinder mit Sekundenkleber zusammenkleben, das CFK Teil gut anschleifen.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf30.jpeg)
+
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf31.jpeg)
