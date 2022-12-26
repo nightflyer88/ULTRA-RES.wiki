@@ -2,7 +2,7 @@ Empfohlener Leim:
 * Holz auf Holz mit Weissleim, Ungeduldige dürfen natürlich auch Sekundenkleber verwenden
 * Neodym Magnete und CFK auf Holz mit Sekundenkleber
 
-Zu beginn wird der längs Spannt S0 auf dem Bauplan ausgerichtet, und die Spannten S2B, S2, S3, S4, S5, S9, S10, S11 verklebt. Während dem trocknen des Leims, alle Bauteile mit Stecknadeln oder Gewichten fixieren. 
+Zu beginn wird der längs Spannt S0 auf dem Bauplan ausgerichtet, und die Spanten S2B, S2, S3, S4, S5, S9, S10, S11 verklebt. Während dem trocknen des Leims, alle Bauteile mit Stecknadeln oder Gewichten fixieren. 
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf1.png)
 
 Bei den Spanten darauf achten, dass die kleine äussere Fläche unten ist, damit später die Bodenverstärkung S12 passt.
@@ -79,7 +79,7 @@ Die Endleiste am Pylon profilieren
 Anlenkhebel zu Spoiler einbauen; dazu ein CFK Stab 2mm auf ca. 10mm Länge zuschneiden
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf28.jpeg)
 
-CFK Achse mit mittelflüssigem Sekundenkleber einkleben, danach bündig schleifen. Darauf achten das der Sekundenkleber nicht in den Hebel läuft und den Hebel festklebt.
+CFK Achse mit mittelflüssigem Sekundenkleber einkleben, danach bündig schleifen. Darauf achten das der Sekundenkleber nicht in den Hebel läuft und diesen festklebt.
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf29.jpeg)
 
 Flächenverbinder mit Sekundenkleber zusammenkleben, das CFK Teil gut anschleifen.
