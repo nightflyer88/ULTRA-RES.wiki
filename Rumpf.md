@@ -82,7 +82,13 @@ Anlenkhebel zu Spoiler einbauen; dazu ein CFK Stab 2mm auf ca. 10mm Länge zusch
 CFK Achse mit mittelflüssigem Sekundenkleber einkleben, danach bündig schleifen. Darauf achten das der Sekundenkleber nicht in den Hebel läuft und diesen festklebt.
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf29.jpeg)
 
-Flächenverbinder mit Sekundenkleber zusammenkleben, das CFK Teil gut anschleifen.
+Ein 30mm langes CFK Rohr 3x2mm und ein 50mm langer CFK Stab 2mm zuschneiden.
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf30.jpeg)
 
+Beides im Rumpf einkleben.
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf31.jpeg)
+
+Flächenverbinder mit Sekundenkleber zusammenkleben, das CFK Teil gut anschleifen.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf32.jpeg)
+
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf33.jpeg)
