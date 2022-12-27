@@ -1,9 +1,23 @@
 # Bauanleitung ULTRA RES 
 ### F3L Wettbewerbsmodell
 
+Features:
+- Abfluggewicht: nur 380g
+- Flächenbelastung: 10.7g/dm2
+- optimierte Flügelgeometrie, damit das Thermik kurbeln auf dem "Randbogen" problemlos zu schaffen ist. So können auch die kleinsten Thermikaufwinde genutzt werden, ohne dass das Modell "ausleert"
+- Pendelseitenruder, dadurch sind sehr enge Wendemanöver möglich
+- Pendelhöhenruder, um den Luftwiderstand beim steuern auf einem minimum zu halten
+- profilierte Leitwerke
+- längerer Heckausleger, dadurch wird die Stabilität weiter erhöht
+- ein etwas anderer Rumpfaufbau um das Gewicht und die Aerodynamik weiter zu optimieren
+- Flügelbefestigung mit Magnet
+- grosszügige Bremsklappen
+- Balastkammer 
+
 Die Anleitung ist evtl. noch nicht komplett, bitte schau etwas später vorbei. 
 
 Falls Du weitere Infos benötigst, steht dir das [RC-Network](https://www.rc-network.de/threads/ultra-res.11928825/) zur Verfügung.
+
 
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Ultra_RES_Info.jpg)
 
