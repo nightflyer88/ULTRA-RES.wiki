@@ -10,7 +10,10 @@
 * [Seitenleitwerk](https://github.com/nightflyer88/ULTRA-RES/wiki/Seitenleitwerk)
 * [Höhenleitwerk](https://github.com/nightflyer88/ULTRA-RES/wiki/Höhenleitwerk)
 * [Fläche](https://github.com/nightflyer88/ULTRA-RES/wiki/Fläche)
-* [Rumpf](https://github.com/nightflyer88/ULTRA-RES/wiki/Rumpf)
+* Rumpf
+  * [Rumpfkeule](https://github.com/nightflyer88/ULTRA-RES/wiki/Rumpf)
+  * [Leitwerksträger](https://github.com/nightflyer88/ULTRA-RES/wiki/Leitwerksträger)
+  * [RC Einbau](https://github.com/nightflyer88/ULTRA-RES/wiki/RC-Einbau)
 * [Bespannung](https://github.com/nightflyer88/ULTRA-RES/wiki/Bespannung)
 
 ### Einstellungen
