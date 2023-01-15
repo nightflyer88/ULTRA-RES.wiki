@@ -24,7 +24,7 @@ Den Ausschnitt mit dem Dremel ausfräsen.
 
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf44.jpeg)
 
-Nachdem die Leitwerke bespannt sind, die CFK-Anlenkteile mit Sekundenkleber einkleben.
+Nachdem die Leitwerke [bespannt](https://github.com/nightflyer88/ULTRA-RES/wiki/Bespannung) sind, die CFK-Anlenkteile mit Sekundenkleber einkleben.
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf45.jpeg)
 
 Mit UHU Endfest 300 bei den beiden CFK-Schubstangen (1.5x0.7mm) einseitig je ein 0.5mm Z-Stahldraht einkleben. Auf der anderen Seite des CFK-Röhrchen noch keine Z-Stahldrähte einkleben.
