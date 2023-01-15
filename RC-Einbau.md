@@ -1,7 +1,7 @@
 Bei allen Servos vorgängig die Null-Position einstellen und je ein Servohebel (Loch für die Anlenkung bei 10mm) montieren. 
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf50.jpeg)
 
-Die Servos im Rumpf einbauen, auf die Kabelführung achten sodass keine Kabel von einem gegenüberliegenden Servo eingeklemmt werden kann.
+Die Servos im Rumpf einbauen, auf die Kabelführung achten sodass keine Kabel von einem gegenüberliegenden Servo eingeklemmt werden können.
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf51.jpeg)
 
 Zwei 0.5mm Z-Stahldrähte biegen.
