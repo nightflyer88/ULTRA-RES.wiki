@@ -10,5 +10,25 @@ Nun den Höhenruderträger am konischen CFK-Rohr mit UHU Endfest 300 fest kleben
 Die Seitenleitwerkfine ebenfalls mit UHU Endfest 300 verkleben, ausrichten und mit einem Tropf Sekundenkleber sichern.
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf39.jpeg)
 
-Mit UHU Endfest 300 bei den beiden CFK-Schubstangen (1.5x0.7mm) einseitig je ein 0.5mm Z-Stahldraht einkleben. Auf der anderen Seite des CFK-Röhrchen noch keine Z-Stahldrähte einkleben.
+Den Ausschnitt für die Seitenruder-Schubstange mit dem Dremel ausfräsen
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf40.jpeg)
+
+Das selbe für die Höhenruder-Schubstange
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf41.jpeg)
+
+Die Rumpfkeule in das CFK-Rohr einpassen, und den Ausschnitt am CFK-Rohr markieren.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf42.jpeg)
+
+Den Ausschnitt mit dem Dremel ausfräsen.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf43.jpeg)
+
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf44.jpeg)
+
+Nachdem die Leitwerke bespannt sind, die CFK-Anlenkteile mit Sekundenkleber einkleben.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf45.jpeg)
+
+Mit UHU Endfest 300 bei den beiden CFK-Schubstangen (1.5x0.7mm) einseitig je ein 0.5mm Z-Stahldraht einkleben. Auf der anderen Seite des CFK-Röhrchen noch keine Z-Stahldrähte einkleben.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf46.jpeg)
+
+Schubstangen und Leitwerke einsetzten, je eine Achse aus 2mm CFK-Rundstab zuschneiden, und an einem Ende leicht festkleben.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf47.jpeg)
