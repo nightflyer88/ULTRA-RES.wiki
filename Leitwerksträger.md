@@ -32,3 +32,8 @@ Mit UHU Endfest 300 bei den beiden CFK-Schubstangen (1.5x0.7mm) einseitig je ein
 
 Schubstangen und Leitwerke einsetzten, je eine Achse aus 2mm CFK-Rundstab zuschneiden, und an einem Ende leicht festkleben.
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf47.jpeg)
+
+Die Rumpfkeule mit 5-Min Epoxy in den Leitwerksträger kleben, und sauber auf den Flächenverbinder ausrichten. 
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf48.jpeg)
+
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf49.jpeg)
