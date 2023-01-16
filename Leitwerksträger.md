@@ -37,3 +37,5 @@ Die Rumpfkeule mit 5-Min Epoxy in den Leitwerksträger kleben, und sauber auf de
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf48.jpeg)
 
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf49.jpeg)
+
+Weiter mit dem [RC Einbau](https://github.com/nightflyer88/ULTRA-RES/wiki/RC-Einbau).
