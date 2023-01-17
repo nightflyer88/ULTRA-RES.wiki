@@ -9,3 +9,6 @@ Zwei 0.5mm Z-Stahldrähte biegen.
 
 Den Z-Stahldraht am Servo einhängen und bei Voll-Ausschlag in die CFK-Schubstange einfahren und mit UHU Endfest 300 verkleben.
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf53.jpeg)
+
+Die Spoileranlenkung mithilfe des weissen Bowdenzugrohr und Stahldraht fertigstellen; auf der Servoseite ein "Z" biegen, am Umlenkhebel nur 90° abbiegen.  
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf54.jpeg)
