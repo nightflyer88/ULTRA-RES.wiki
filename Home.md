@@ -14,12 +14,16 @@ Features:
 - grosszügige Bremsklappen
 - Balastkammer 
 
-Die Anleitung ist evtl. noch nicht komplett, bitte schau etwas später vorbei. 
-
 Falls Du weitere Infos benötigst, steht dir das [RC-Network](https://www.rc-network.de/threads/ultra-res.11928825/) zur Verfügung.
 
 
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Ultra_RES_Info.jpg)
+
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/ultra_leh11.jpeg)
+
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/ultra_leh10.jpeg)
+
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/ultra_leh12.jpeg)
 
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/ultra_leh1.jpeg)
 
