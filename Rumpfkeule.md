@@ -87,6 +87,8 @@ Flächenverbinder an Flügelholm einpassen, bis dieser mit leichtem Spiel reinpa
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf34.jpeg)
 
 Den Flächenverbinder in den Rumpf kleben; dazu mithilfe einer Fläche den Verbinder ausrichten, und mit wenig Leim heften. Nun die Fläche entfernen, den Verbinder überprüfen so dass dieser gleichmässig verteilt ist, danach fertig verkleben.
+
+Die Magnete zur Flächenbefestigung können nun auch mit Sekundenkleber verklebt werden.
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf35.jpeg)
 
 Weiter mit dem [Leitwerksträger](https://github.com/nightflyer88/ULTRA-RES/wiki/Leitwerksträger).
