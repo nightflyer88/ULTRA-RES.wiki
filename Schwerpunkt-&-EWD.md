@@ -4,5 +4,5 @@ Den Schwerpunkt auf 66mm von der Nasenleiste an der Wurzelrippe einstellen. Dazu
 ### EWD
 EWD auf 1.5° einstellen.
 
-### Hochstarthacken
-Den Hochstarthacken auf 74-75mm von der Nasenleiste einstellen.
+### Hochstarthaken
+Den Hochstarthaken auf 74-75mm von der Nasenleiste einstellen.
