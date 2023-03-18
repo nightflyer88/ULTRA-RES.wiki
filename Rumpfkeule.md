@@ -17,16 +17,16 @@ Rumpfwurzelrippe S0A und Verstärkung S0B einkleben. Danach Spant S1 einkleben.
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf5.png)
 
 Rumpf umdrehen und die Spannten S2B, S2, S3, S4, S5, S6, S7, S8, S11 verkleben.
-![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf10.png)
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf10.jpeg)
 
-Rumpfwurzelrippe S0A und Verstärkung S0B einkleben.
-![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf11.png)
+Rumpfwurzelrippe S0A, Verstärkung S0B und Hochstarthakenführung S0C einkleben.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf11.jpeg)
 
-Hochstarthakenführung S0C und Spant S1 einkleben.
-![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf12.png)
+Spant S1 einkleben.
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf12.jpeg)
 
 Bei allen schrägen Spanten die Nuten für die 3x3 Kieferleisten einpassen.
-![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf7.png)
+![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf13.jpeg)
 
 Beidseitig alle Kieferleisten einkleben, vorne beim Spant S11 auf Länge schneiden.
 ![](https://github.com/nightflyer88/ULTRA-RES/blob/main/Rumpf/Rumpf14.png)
